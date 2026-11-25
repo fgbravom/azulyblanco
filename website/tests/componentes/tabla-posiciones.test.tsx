@@ -11,7 +11,7 @@ describe('TablaPosiciones', () => {
   it('muestra la fecha, la fuente y las 13 filas de la serie', () => {
     render(<TablaPosiciones tabla={primera!} />)
     expect(screen.getByRole('heading', { name: 'Tabla de posiciones' })).toBeInTheDocument()
-    expect(screen.getByText('Campeonato ANFA 2026 · Clausura · Fecha N°27')).toBeInTheDocument()
+    expect(screen.getByText('Campeonato ANFA 2026 · Clausura · Fecha N°28')).toBeInTheDocument()
     expect(screen.getAllByRole('row')).toHaveLength(14)
     expect(screen.getByText(/Asociación de Fútbol Curicó Aguas Negras/)).toBeInTheDocument()
   })
@@ -23,7 +23,7 @@ describe('TablaPosiciones', () => {
     expect(within(filas[0]).getByText('16')).toBeInTheDocument()
     expect(within(filas[0]).getByText('+15')).toBeInTheDocument()
     expect(within(filas[12]).getByText('U de Chile')).toBeInTheDocument()
-    expect(within(filas[12]).getByText('-15')).toBeInTheDocument()
+    expect(within(filas[12]).getByText('-18')).toBeInTheDocument()
   })
 
   it('destaca la fila de Azul y Blanco', () => {

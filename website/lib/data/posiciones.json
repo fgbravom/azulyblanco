@@ -2,7 +2,7 @@
   "campeonato": "Campeonato ANFA 2026",
   "torneo": "Clausura",
   "organizador": "Asociación de Fútbol Curicó Aguas Negras",
-  "fecha_numero": 27,
+  "fecha_numero": 28,
   "fuente": "Imágenes oficiales de ANFA con las tablas de posiciones, transcritas a mano",
   "leyenda": { "pos": "Posición", "equipo": "Equipo", "pts": "Puntos", "pj": "Partidos jugados", "g": "Ganados", "e": "Empatados", "p": "Perdidos", "gf": "Goles a favor", "gc": "Goles en contra", "dg": "Diferencia de gol" },
   "series": [
@@ -10,36 +10,34 @@
       "slug": "35",
       "nombre": "Serie 35",
       "tabla": [
-        { "pos": 1, "equipo": "Andres Negrete", "pts": 15, "pj": 6, "g": 5, "e": 0, "p": 1, "gf": 9, "gc": 2, "dg": 7 },
-        { "pos": 2, "equipo": "Curicó Unido Amateur", "pts": 13, "pj": 5, "g": 4, "e": 1, "p": 0, "gf": 15, "gc": 1, "dg": 14 },
-        { "pos": 3, "equipo": "San Martin", "pts": 13, "pj": 5, "g": 4, "e": 1, "p": 0, "gf": 15, "gc": 4, "dg": 11 },
-        { "pos": 4, "equipo": "Real Curicó", "pts": 12, "pj": 5, "g": 4, "e": 0, "p": 1, "gf": 11, "gc": 4, "dg": 7 },
-        { "pos": 5, "equipo": "J. Valvanera", "pts": 11, "pj": 6, "g": 3, "e": 2, "p": 1, "gf": 12, "gc": 7, "dg": 5 },
-        { "pos": 6, "equipo": "Orilla de Martinez", "pts": 9, "pj": 5, "g": 2, "e": 3, "p": 0, "gf": 10, "gc": 4, "dg": 6 },
-        { "pos": 7, "equipo": "Azul y Blanco", "pts": 5, "pj": 5, "g": 1, "e": 2, "p": 2, "gf": 4, "gc": 4, "dg": 0, "es_ayb": true },
-        { "pos": 8, "equipo": "Samuel Reyes", "pts": 4, "pj": 4, "g": 1, "e": 1, "p": 2, "gf": 7, "gc": 14, "dg": -7 },
-        { "pos": 9, "equipo": "Barrio Colon", "pts": 3, "pj": 5, "g": 1, "e": 0, "p": 4, "gf": 4, "gc": 10, "dg": -6 },
-        { "pos": 10, "equipo": "Patricio Gutierrez", "pts": 3, "pj": 4, "g": 1, "e": 0, "p": 3, "gf": 5, "gc": 12, "dg": -7 },
-        { "pos": 11, "equipo": "Colo Colo", "pts": 3, "pj": 5, "g": 1, "e": 0, "p": 4, "gf": 7, "gc": 12, "dg": -5 },
-        { "pos": 12, "equipo": "21 de Mayo", "pts": 0, "pj": 5, "g": 0, "e": 0, "p": 5, "gf": 3, "gc": 13, "dg": -10 },
-        { "pos": 13, "equipo": "J. Aguas Negras", "pts": 0, "pj": 4, "g": 0, "e": 0, "p": 4, "gf": 2, "gc": 12, "dg": -10 }
+        { "pos": 1, "equipo": "Andres Negrete", "pts": 18, "pj": 7, "g": 6, "e": 0, "p": 1, "gf": 12, "gc": 2, "dg": 10 },
+        { "pos": 2, "equipo": "San Martin", "pts": 17, "pj": 7, "g": 5, "e": 2, "p": 0, "gf": 19, "gc": 5, "dg": 14 },
+        { "pos": 3, "equipo": "Curicó Unido Amateur", "pts": 16, "pj": 6, "g": 5, "e": 1, "p": 0, "gf": 17, "gc": 2, "dg": 15 },
+        { "pos": 4, "equipo": "J. Valvanera", "pts": 14, "pj": 7, "g": 4, "e": 2, "p": 1, "gf": 15, "gc": 7, "dg": 8 },
+        { "pos": 5, "equipo": "Real Curicó", "pts": 13, "pj": 6, "g": 4, "e": 1, "p": 1, "gf": 12, "gc": 5, "dg": 7 },
+        { "pos": 6, "equipo": "Orilla de Martinez", "pts": 12, "pj": 6, "g": 3, "e": 3, "p": 0, "gf": 13, "gc": 4, "dg": 9 },
+        { "pos": 7, "equipo": "Azul y Blanco", "pts": 11, "pj": 7, "g": 3, "e": 2, "p": 2, "gf": 9, "gc": 4, "dg": 5, "es_ayb": true },
+        { "pos": 8, "equipo": "Samuel Reyes", "pts": 7, "pj": 5, "g": 2, "e": 1, "p": 2, "gf": 11, "gc": 13, "dg": -2 },
+        { "pos": 9, "equipo": "Barrio Colon", "pts": 6, "pj": 6, "g": 2, "e": 0, "p": 4, "gf": 7, "gc": 10, "dg": -3 },
+        { "pos": 10, "equipo": "Colo Colo", "pts": 6, "pj": 7, "g": 2, "e": 0, "p": 5, "gf": 10, "gc": 14, "dg": -4 },
+        { "pos": 11, "equipo": "21 de Mayo", "pts": 3, "pj": 6, "g": 1, "e": 0, "p": 5, "gf": 6, "gc": 14, "dg": -8 },
+        { "pos": 12, "equipo": "J. Aguas Negras", "pts": 3, "pj": 6, "g": 1, "e": 0, "p": 5, "gf": 6, "gc": 14, "dg": -8 }
       ]
     },
     {
       "slug": "honor",
       "nombre": "Serie Honor",
       "tabla": [
-        { "pos": 1, "equipo": "Andres Negrete", "pts": 16, "pj": 6, "g": 5, "e": 1, "p": 0, "gf": 19, "gc": 3, "dg": 16 },
-        { "pos": 2, "equipo": "Orilla de Martinez", "pts": 16, "pj": 6, "g": 5, "e": 1, "p": 0, "gf": 12, "gc": 3, "dg": 9 },
-        { "pos": 3, "equipo": "San Martin", "pts": 14, "pj": 7, "g": 4, "e": 2, "p": 1, "gf": 14, "gc": 7, "dg": 7 },
-        { "pos": 4, "equipo": "J. Valvanera", "pts": 12, "pj": 6, "g": 3, "e": 3, "p": 0, "gf": 11, "gc": 4, "dg": 7 },
-        { "pos": 5, "equipo": "Real Curicó", "pts": 10, "pj": 7, "g": 3, "e": 1, "p": 3, "gf": 7, "gc": 8, "dg": -1 },
-        { "pos": 6, "equipo": "Samuel Reyes", "pts": 7, "pj": 6, "g": 2, "e": 1, "p": 3, "gf": 5, "gc": 10, "dg": -5 },
-        { "pos": 7, "equipo": "Colo Colo", "pts": 4, "pj": 6, "g": 1, "e": 1, "p": 4, "gf": 3, "gc": 10, "dg": -7 },
-        { "pos": 8, "equipo": "Azul y Blanco", "pts": 4, "pj": 6, "g": 1, "e": 1, "p": 4, "gf": 6, "gc": 14, "dg": -8, "es_ayb": true },
-        { "pos": 9, "equipo": "J. Aguas Negras", "pts": 1, "pj": 5, "g": 0, "e": 1, "p": 4, "gf": 11, "gc": 7, "dg": 4 },
-        { "pos": 10, "equipo": "Luna FC", "pts": 0, "pj": 3, "g": 0, "e": 0, "p": 3, "gf": 1, "gc": 6, "dg": -5 },
-        { "pos": 11, "equipo": "Gonzalo Reyes", "pts": 0, "pj": 1, "g": 0, "e": 0, "p": 1, "gf": 0, "gc": 3, "dg": -3 }
+        { "pos": 1, "equipo": "Andres Negrete", "pts": 22, "pj": 8, "g": 7, "e": 1, "p": 0, "gf": 32, "gc": 3, "dg": 29 },
+        { "pos": 2, "equipo": "Orilla de Martinez", "pts": 19, "pj": 7, "g": 6, "e": 1, "p": 0, "gf": 15, "gc": 3, "dg": 12 },
+        { "pos": 3, "equipo": "San Martin", "pts": 17, "pj": 8, "g": 5, "e": 2, "p": 1, "gf": 16, "gc": 7, "dg": 9 },
+        { "pos": 4, "equipo": "J. Valvanera", "pts": 15, "pj": 7, "g": 4, "e": 3, "p": 0, "gf": 14, "gc": 4, "dg": 10 },
+        { "pos": 5, "equipo": "Real Curicó", "pts": 13, "pj": 9, "g": 4, "e": 1, "p": 4, "gf": 10, "gc": 10, "dg": 0 },
+        { "pos": 6, "equipo": "Colo Colo", "pts": 10, "pj": 8, "g": 3, "e": 1, "p": 4, "gf": 9, "gc": 10, "dg": -1 },
+        { "pos": 7, "equipo": "Samuel Reyes", "pts": 10, "pj": 7, "g": 3, "e": 1, "p": 3, "gf": 8, "gc": 10, "dg": -2 },
+        { "pos": 8, "equipo": "Azul y Blanco", "pts": 7, "pj": 8, "g": 2, "e": 1, "p": 5, "gf": 9, "gc": 17, "dg": -8, "es_ayb": true },
+        { "pos": 9, "equipo": "J. Aguas Negras", "pts": 4, "pj": 6, "g": 1, "e": 1, "p": 4, "gf": 9, "gc": 14, "dg": -5 },
+        { "pos": 10, "equipo": "Luna FC", "pts": 3, "pj": 5, "g": 1, "e": 0, "p": 4, "gf": 4, "gc": 16, "dg": -12 }
       ]
     },
     {
@@ -48,17 +46,17 @@
       "tabla": [
         { "pos": 1, "equipo": "J. Valvanera", "pts": 16, "pj": 6, "g": 5, "e": 1, "p": 0, "gf": 15, "gc": 0, "dg": 15 },
         { "pos": 2, "equipo": "Orilla de Martinez", "pts": 13, "pj": 6, "g": 4, "e": 1, "p": 1, "gf": 9, "gc": 5, "dg": 4 },
-        { "pos": 3, "equipo": "21 de Mayo", "pts": 10, "pj": 5, "g": 3, "e": 1, "p": 1, "gf": 12, "gc": 4, "dg": 8 },
-        { "pos": 4, "equipo": "J. Aguas Negras", "pts": 10, "pj": 5, "g": 3, "e": 1, "p": 1, "gf": 9, "gc": 3, "dg": 6 },
-        { "pos": 5, "equipo": "Samuel Reyes", "pts": 9, "pj": 3, "g": 3, "e": 0, "p": 0, "gf": 10, "gc": 5, "dg": 5 },
-        { "pos": 6, "equipo": "San Martin", "pts": 8, "pj": 5, "g": 2, "e": 2, "p": 1, "gf": 7, "gc": 8, "dg": -1 },
-        { "pos": 7, "equipo": "Azul y Blanco", "pts": 7, "pj": 5, "g": 2, "e": 1, "p": 2, "gf": 7, "gc": 6, "dg": 1, "es_ayb": true },
-        { "pos": 8, "equipo": "Curicó Unido Amateur", "pts": 7, "pj": 4, "g": 2, "e": 1, "p": 1, "gf": 3, "gc": 4, "dg": -1 },
-        { "pos": 9, "equipo": "D. Liceo", "pts": 7, "pj": 6, "g": 2, "e": 1, "p": 3, "gf": 7, "gc": 10, "dg": -3 },
-        { "pos": 10, "equipo": "Andres Negrete", "pts": 4, "pj": 5, "g": 1, "e": 1, "p": 3, "gf": 9, "gc": 11, "dg": -2 },
-        { "pos": 11, "equipo": "Colo Colo", "pts": 3, "pj": 6, "g": 1, "e": 0, "p": 5, "gf": 7, "gc": 15, "dg": -8 },
-        { "pos": 12, "equipo": "Barrio Colon", "pts": 0, "pj": 5, "g": 0, "e": 0, "p": 5, "gf": 5, "gc": 14, "dg": -9 },
-        { "pos": 13, "equipo": "U de Chile", "pts": 0, "pj": 5, "g": 0, "e": 0, "p": 5, "gf": 4, "gc": 19, "dg": -15 }
+        { "pos": 3, "equipo": "Samuel Reyes", "pts": 12, "pj": 4, "g": 4, "e": 0, "p": 0, "gf": 16, "gc": 5, "dg": 11 },
+        { "pos": 4, "equipo": "San Martin", "pts": 11, "pj": 6, "g": 3, "e": 2, "p": 1, "gf": 12, "gc": 8, "dg": 4 },
+        { "pos": 5, "equipo": "D. Liceo", "pts": 11, "pj": 7, "g": 3, "e": 2, "p": 2, "gf": 10, "gc": 11, "dg": -1 },
+        { "pos": 6, "equipo": "21 de Mayo", "pts": 10, "pj": 5, "g": 3, "e": 1, "p": 1, "gf": 12, "gc": 4, "dg": 8 },
+        { "pos": 7, "equipo": "J. Aguas Negras", "pts": 10, "pj": 5, "g": 3, "e": 1, "p": 1, "gf": 9, "gc": 3, "dg": 6 },
+        { "pos": 8, "equipo": "Andres Negrete", "pts": 7, "pj": 6, "g": 2, "e": 1, "p": 3, "gf": 12, "gc": 11, "dg": 1 },
+        { "pos": 9, "equipo": "Azul y Blanco", "pts": 7, "pj": 6, "g": 2, "e": 1, "p": 3, "gf": 8, "gc": 8, "dg": 0, "es_ayb": true },
+        { "pos": 10, "equipo": "Curicó Unido Amateur", "pts": 5, "pj": 6, "g": 1, "e": 2, "p": 3, "gf": 3, "gc": 16, "dg": -13 },
+        { "pos": 11, "equipo": "Barrio Colon", "pts": 3, "pj": 6, "g": 1, "e": 0, "p": 5, "gf": 10, "gc": 15, "dg": -5 },
+        { "pos": 12, "equipo": "Colo Colo", "pts": 3, "pj": 7, "g": 1, "e": 0, "p": 6, "gf": 8, "gc": 20, "dg": -12 },
+        { "pos": 13, "equipo": "U de Chile", "pts": 0, "pj": 6, "g": 0, "e": 0, "p": 6, "gf": 4, "gc": 22, "dg": -18 }
       ]
     }
   ],
@@ -72,23 +70,13 @@
   "notas": [
     "Los datos reproducen las imágenes, salvo las filas cuyas cifras no cuadraban entre sí: ahí PJ y DG se recalculan con G, E, P, GF y GC (ver 'correcciones').",
     "Los nombres de equipo están tal como figuran en cada imagen salvo erratas evidentes ('SAN MARTN' en Serie 35 → 'San Martin'; 'J.VALVANERA' → 'J. Valvanera'). Ojo: 'Barrio Colón' (Serie 35) y 'Barrio Colon' (Primera), y 'San Martin' en las tres series, son los mismos clubes; unificar al cruzar con la tabla de equipos.",
-        "Hay equipos sin PJ homogéneos (algunos con 1 partido y otros con 3 en la misma misma fecha): la numeración refleja la fecha del torneo, no partidos jugados por equipo."
+    "Hay equipos sin PJ homogéneos (algunos con 1 partido y otros con 3 en la misma misma fecha): la numeración refleja la fecha del torneo, no partidos jugados por equipo."
   ],
   "correcciones": [
     {
       "serie": "35",
-      "equipo": "Real Curicó",
-      "detalle": "La imagen trae DG +8; con GF 11 y GC 4 es +7."
-    },
-    {
-      "serie": "35",
       "equipo": "Colo Colo",
-      "detalle": "La imagen trae DG -10; con GF 7 y GC 12 es -5."
-    },
-    {
-      "serie": "honor",
-      "equipo": "J. Aguas Negras",
-      "detalle": "La imagen trae DG -4; con GF 11 y GC 7 es +4."
+      "detalle": "La imagen salta de la posición 9 a la 11 (no hay 10); se renumera: Colo Colo 10, 21 de Mayo 11, J. Aguas Negras 12."
     }
   ]
 }

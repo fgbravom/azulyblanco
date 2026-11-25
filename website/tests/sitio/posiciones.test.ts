@@ -13,12 +13,12 @@ describe('tabla de posiciones ANFA', () => {
     const tabla = getPosicionesSerie('primera')
     expect(tabla?.campeonato).toBe('Campeonato ANFA 2026')
     expect(tabla?.torneo).toBe('Clausura')
-    expect(tabla?.fechaNumero).toBe(27)
+    expect(tabla?.fechaNumero).toBe(28)
     expect(tabla?.organizador).toBe('Asociación de Fútbol Curicó Aguas Negras')
   })
 
   it('cada tabla viene numerada del 1 al total de equipos', () => {
-    expect(posiciones.series.map((serie) => serie.tabla.length)).toEqual([13, 11, 13])
+    expect(posiciones.series.map((serie) => serie.tabla.length)).toEqual([12, 10, 13])
     for (const serie of posiciones.series) {
       expect(serie.tabla.map((fila) => fila.pos)).toEqual(serie.tabla.map((_, i) => i + 1))
     }
@@ -37,11 +37,7 @@ describe('tabla de posiciones ANFA', () => {
   })
 
   it('las correcciones a la imagen oficial quedan registradas', () => {
-    expect(posiciones.correcciones.map((c) => `${c.serie}:${c.equipo}`)).toEqual([
-      '35:Real Curicó',
-      '35:Colo Colo',
-      'honor:J. Aguas Negras',
-    ])
+    expect(posiciones.correcciones.map((c) => `${c.serie}:${c.equipo}`)).toEqual(['35:Colo Colo'])
   })
 
   it('marca a Azul y Blanco en las tres series', () => {
