@@ -52,7 +52,7 @@ interface TablaPosicionesProps {
 }
 
 export function TablaPosiciones({ tabla, escudos = {} }: TablaPosicionesProps) {
-  const { campeonato, torneo, fechaNumero, organizador, leyenda, equivalencias, serie } = tabla
+  const { campeonato, torneo, fechaNumero, organizador, clasifican, leyenda, equivalencias, serie } = tabla
 
   return (
     <div>
@@ -87,12 +87,20 @@ export function TablaPosiciones({ tabla, escudos = {} }: TablaPosicionesProps) {
           <tbody>
             {serie.tabla.map((fila) => {
               const esAyb = fila.es_ayb === true
+              const clasifica = fila.pos <= clasifican
               return (
                 <tr
                   key={fila.equipo}
                   className={`border-t border-gray-100 ${esAyb ? 'bg-azul-primario/5 font-semibold' : 'even:bg-gray-50/60'}`}
                 >
-                  <td className="px-3 py-2.5 text-center text-gray-500">{fila.pos}</td>
+                  <td
+                    className={`border-l-4 px-3 py-2.5 text-center ${
+                      clasifica ? 'border-l-emerald-500 font-semibold text-emerald-700' : 'border-l-transparent text-gray-500'
+                    }`}
+                  >
+                    {fila.pos}
+                    {clasifica && <span className="sr-only"> (zona de clasificación)</span>}
+                  </td>
                   <td className="w-12 px-1 py-2">
                     <Escudo src={esAyb ? ESCUDO_AYB : escudos[claveEquipo(equivalencias[fila.equipo] ?? fila.equipo)]} equipo={fila.equipo} />
                   </td>
@@ -115,7 +123,14 @@ export function TablaPosiciones({ tabla, escudos = {} }: TablaPosicionesProps) {
         </table>
       </div>
 
-      <p className="mt-4 text-center text-xs text-gray-500">
+      {clasifican > 0 && (
+        <p className="mt-4 flex items-center justify-center gap-2 text-xs text-gray-600">
+          <span aria-hidden="true" className="h-3 w-1 rounded-sm bg-emerald-500" />
+          Clasifican del 1.° al {clasifican}.° lugar
+        </p>
+      )}
+
+      <p className="mt-2 text-center text-xs text-gray-500">
         Fuente: {organizador}. Cifras de la tabla oficial; si una fila no cuadra, PJ y DG se ajustan a los resultados.
       </p>
     </div>

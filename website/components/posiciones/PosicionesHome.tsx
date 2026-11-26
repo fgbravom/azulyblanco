@@ -39,10 +39,18 @@ function TablaCompacta({ tabla, escudos }: { tabla: TablaPublicada; escudos: Rec
         <tbody>
           {tabla.serie.tabla.map((fila) => {
             const esAyb = fila.es_ayb === true
+            const clasifica = fila.pos <= tabla.clasifican
             const src = esAyb ? ESCUDO_AYB : escudos[claveEquipo(tabla.equivalencias[fila.equipo] ?? fila.equipo)]
             return (
               <tr key={fila.equipo} className={`border-t border-white/10 ${esAyb ? 'bg-white/10 font-semibold' : ''}`}>
-                <td className="w-8 px-3 py-2.5 text-center text-white/80">{fila.pos}</td>
+                <td
+                  className={`w-8 border-l-[3px] px-3 py-2.5 text-center ${
+                    clasifica ? 'border-l-emerald-400 font-semibold text-emerald-300' : 'border-l-transparent text-white/80'
+                  }`}
+                >
+                  {fila.pos}
+                  {clasifica && <span className="sr-only"> (zona de clasificación)</span>}
+                </td>
                 <td className="w-9 py-2">
                   <Escudo src={src} equipo={fila.equipo} />
                 </td>
@@ -60,7 +68,14 @@ function TablaCompacta({ tabla, escudos }: { tabla: TablaPublicada; escudos: Rec
           })}
         </tbody>
       </table>
-      <p className="border-t border-white/10 px-3 py-2 text-xs text-white/60">
+      <p className="flex flex-wrap items-center gap-x-2 border-t border-white/10 px-3 py-2 text-xs text-white/60">
+        {tabla.clasifican > 0 && (
+          <>
+            <span aria-hidden="true" className="h-3 w-[3px] rounded-sm bg-emerald-400" />
+            <span>Clasifican del 1.° al {tabla.clasifican}.°</span>
+            <span aria-hidden="true">·</span>
+          </>
+        )}
         Fecha N°{tabla.fechaNumero} · {tabla.torneo} · Fuente: {tabla.organizador}
       </p>
     </div>

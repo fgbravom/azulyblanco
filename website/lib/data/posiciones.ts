@@ -44,6 +44,8 @@ const posicionesSchema = z.object({
   torneo: z.string().min(1),
   organizador: z.string().min(1),
   fecha_numero: z.number().int().positive(),
+  // Cuántos equipos de arriba clasifican a la siguiente fase (la imagen oficial los marca en rojo)
+  clasifican: z.number().int().nonnegative(),
   fuente: z.string().min(1),
   leyenda: z.record(z.string(), z.string()),
   series: z.array(serieSchema).min(1),
@@ -67,6 +69,8 @@ export interface TablaPublicada {
   torneo: string
   organizador: string
   fechaNumero: number
+  /** Las posiciones 1..clasifican se destacan como zona de clasificación */
+  clasifican: number
   leyenda: Record<string, string>
   equivalencias: Record<string, string>
   serie: SeriePosiciones
@@ -85,6 +89,7 @@ export function getPosicionesSerie(slug: string): TablaPublicada | null {
     torneo: posiciones.torneo,
     organizador: posiciones.organizador,
     fechaNumero: posiciones.fecha_numero,
+    clasifican: posiciones.clasifican,
     leyenda: posiciones.leyenda,
     equivalencias: posiciones.equivalencias_catalogo,
     serie,

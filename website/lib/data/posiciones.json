@@ -3,6 +3,7 @@
   "torneo": "Clausura",
   "organizador": "Asociación de Fútbol Curicó Aguas Negras",
   "fecha_numero": 28,
+  "clasifican": 7,
   "fuente": "Imágenes oficiales de ANFA con las tablas de posiciones, transcritas a mano",
   "leyenda": { "pos": "Posición", "equipo": "Equipo", "pts": "Puntos", "pj": "Partidos jugados", "g": "Ganados", "e": "Empatados", "p": "Perdidos", "gf": "Goles a favor", "gc": "Goles en contra", "dg": "Diferencia de gol" },
   "series": [

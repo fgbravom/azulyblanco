@@ -33,6 +33,15 @@ describe('TablaPosiciones', () => {
     expect(within(fila).getByText('(nuestro club)')).toHaveClass('sr-only')
   })
 
+  it('marca del 1.° al 7.° como zona de clasificación', () => {
+    render(<TablaPosiciones tabla={primera!} />)
+    const filas = screen.getAllByRole('row').slice(1)
+    expect(within(filas[6]).getAllByRole('cell')[0]).toHaveClass('border-l-emerald-500')
+    expect(within(filas[6]).getByText('(zona de clasificación)')).toHaveClass('sr-only')
+    expect(within(filas[7]).getAllByRole('cell')[0]).toHaveClass('border-l-transparent')
+    expect(screen.getByText('Clasifican del 1.° al 7.° lugar')).toBeInTheDocument()
+  })
+
   it('explica las siglas con el título de la columna', () => {
     render(<TablaPosiciones tabla={primera!} />)
     expect(screen.getByTitle('Partidos jugados')).toHaveTextContent('PJ')

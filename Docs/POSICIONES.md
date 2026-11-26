@@ -19,6 +19,7 @@ La Asociación de Fútbol Curicó Aguas Negras publica cada fecha una imagen con
 - Cada corrección se anota en `correcciones` con serie, equipo y lo que decía la imagen. La web no las muestra: quedan registradas para consultarlas con la asociación.
 - Si una serie no aparece en la imagen, se quita del JSON: la sección no se renderiza en esa página.
 - El flag `es_ayb` resalta la fila del club en la tabla pública.
+- `clasifican` indica cuántos equipos de arriba clasifican (la imagen oficial los marca en rojo; hoy son 7 en las tres series). Esas posiciones se pintan con una barra verde y una leyenda bajo la tabla.
 
 ## Escudos
 
