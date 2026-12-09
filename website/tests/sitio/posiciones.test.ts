@@ -13,7 +13,7 @@ describe('tabla de posiciones ANFA', () => {
     const tabla = getPosicionesSerie('primera')
     expect(tabla?.campeonato).toBe('Campeonato ANFA 2026')
     expect(tabla?.torneo).toBe('Clausura')
-    expect(tabla?.fechaNumero).toBe(28)
+    expect(tabla?.fechaNumero).toBe(29)
     expect(tabla?.organizador).toBe('Asociación de Fútbol Curicó Aguas Negras')
   })
 
